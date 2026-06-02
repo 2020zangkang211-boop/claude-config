@@ -1,0 +1,4 @@
+- [语言偏好](language-preference.md) — 始终使用中文回复
+- [用户位置](user-location.md) — 深圳（中国），需注意网络环境
+- [Claude Code 配置](claude-setup.md) — 安装方式、启动命令、后端模型
+- [抖音数据分析项目](douyin-data-analysis.md) — 云水禾账号数据分析，已完成 Excel+OCR+报告，待获取口播文案
